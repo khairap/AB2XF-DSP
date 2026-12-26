@@ -1,0 +1,12 @@
+/build/
+/out/
+/.vs/
+/.vscode/
+*.wav
+*.obj
+*.o
+*.exe
+*.pdb
+*.user
+CMakeUserPresets.json
+/build-codec/
